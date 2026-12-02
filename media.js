@@ -1,0 +1,398 @@
+window.PORTFOLIO_MEDIA = {
+  "hero": {
+    "src": "assets/photos/hero.webp",
+    "alt": "Айсана — ұлттық әшекеймен түскен портрет",
+    "position": "50% 34%"
+  },
+  "photos": [
+    {
+      "src": "assets/photos/summer-portrait.webp",
+      "alt": "Жазғы фотосессия — қалпақпен түскен портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/summer-seated.webp",
+      "alt": "Жазғы фотосессия — табиғат аясындағы портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/summer-beauty.webp",
+      "alt": "Жазғы фотосессиядағы образ",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/summer-picnic.webp",
+      "alt": "Табиғат аясындағы фотосессия",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/summer-reading.webp",
+      "alt": "Кітаппен түскен жазғы фото",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-seated.webp",
+      "alt": "Студиядағы күзгі образ — отырған қалып",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/fashion-red-stage.webp",
+      "alt": "Сән сахнасындағы қызыл көйлек",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/autumn-hat.webp",
+      "alt": "Күзгі фотосессия — бас киіммен",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-seated-portrait.webp",
+      "alt": "Күзгі табиғат аясындағы портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-cup.webp",
+      "alt": "Күзгі фотосессия — кесемен",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-reading.webp",
+      "alt": "Күзгі фотосессия — кітап оқыған сәт",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-portrait.webp",
+      "alt": "Күзгі фотосессия — кітаппен түскен портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/autumn-pumpkin.webp",
+      "alt": "Күзгі фотосессия — асқабақпен",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/hero.webp",
+      "alt": "Айсана — ұлттық әшекеймен түскен портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/studio-portrait.webp",
+      "alt": "Айсана — студиялық портрет",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/studio-autumn.webp",
+      "alt": "Студиядағы күзгі образ",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/studio-reading.webp",
+      "alt": "Студиядағы кітаппен түскен фото",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/creative-workshop.webp",
+      "alt": "Шығармашылық шеберханадағы сәт",
+      "category": "portrait"
+    },
+    {
+      "src": "assets/photos/fashion-white-full.webp",
+      "alt": "Ақ көйлектегі толық образ",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/fashion-white.webp",
+      "alt": "Ақ көйлек пен қолшатыр",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/fashion-white-portrait.webp",
+      "alt": "Ақ көйлектегі сән портреті",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/fashion-parasol.webp",
+      "alt": "Сән түсіріліміндегі портрет",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/vocal-stage.webp",
+      "alt": "Сахнада ән орындау",
+      "category": "vocal"
+    },
+    {
+      "src": "assets/photos/vocal-awards.webp",
+      "alt": "Дипломдар мен марапаттар",
+      "category": "vocal"
+    },
+    {
+      "src": "assets/photos/vocal-awards-memory.webp",
+      "alt": "Байқаудан естелік фото",
+      "category": "vocal"
+    },
+    {
+      "src": "assets/photos/acting-studio.webp",
+      "alt": "Актерлік студиядағы сәт",
+      "category": "acting"
+    }
+  ],
+  "videos": [
+    {
+      "src": "assets/videos/vocal-live.mp4",
+      "poster": "assets/videos/vocal-live.webp",
+      "title": "Музыка мектебіндегі өнер көрсету",
+      "category": "vocal",
+      "description": "Сахнадағы жанды орындаудың толық бейнесі.",
+      "duration": "2:04"
+    },
+    {
+      "src": "assets/videos/vocal-studio-session.mp4",
+      "poster": "assets/videos/vocal-studio-session.webp",
+      "title": "Студиядағы жазба",
+      "category": "vocal",
+      "description": "Дыбыс жазу студиясындағы жұмыс.",
+      "duration": "0:44"
+    },
+    {
+      "src": "assets/videos/vocal-studio.mp4",
+      "poster": "assets/videos/vocal-studio.webp",
+      "title": "Дыбыс жазу студиясында",
+      "category": "vocal",
+      "description": "Студиядағы вокал жұмысы.",
+      "duration": "1:16"
+    },
+    {
+      "src": "assets/videos/vocal-lesson-close.mp4",
+      "poster": "assets/videos/vocal-lesson-close.webp",
+      "title": "Вокал сабағы",
+      "category": "vocal",
+      "description": "Сабақ барысындағы орындау.",
+      "duration": "0:40"
+    },
+    {
+      "src": "assets/videos/vocal-piano-rehearsal.mp4",
+      "poster": "assets/videos/vocal-piano-rehearsal.webp",
+      "title": "Пианиномен дайындық",
+      "category": "vocal",
+      "description": "Музыкалық сүйемелдеумен дайындық.",
+      "duration": "0:43"
+    },
+    {
+      "src": "assets/videos/stage-performance.mp4",
+      "poster": "assets/videos/stage-performance.webp",
+      "title": "Сахналық қойылым",
+      "category": "acting",
+      "description": "Театрлық қойылымның толық бейнесі.",
+      "duration": "3:15"
+    },
+    {
+      "src": "assets/videos/dance-rehearsal.mp4",
+      "poster": "assets/videos/dance-rehearsal.webp",
+      "title": "Подиумға дайындық",
+      "category": "fashion",
+      "description": "Қозғалыс пен образға дайындық сәттері.",
+      "duration": "0:28"
+    },
+    {
+      "src": "assets/videos/fashion-backstage.mp4",
+      "poster": "assets/videos/fashion-backstage.webp",
+      "title": "Сән көрсетілімінің кадрлары",
+      "category": "fashion",
+      "description": "Сахна сыртындағы және подиумдағы сәттер.",
+      "duration": "0:54"
+    },
+    {
+      "src": "assets/videos/fashion-runway.mp4",
+      "poster": "assets/videos/fashion-runway.webp",
+      "title": "Подиумдағы сәттер",
+      "category": "fashion",
+      "description": "Сән көрсетілімінің толық бейнесі.",
+      "duration": "0:10"
+    },
+    {
+      "src": "assets/videos/fashion-blue.mp4",
+      "poster": "assets/videos/fashion-blue.webp",
+      "title": "Көгілдір образ",
+      "category": "fashion",
+      "description": "Балалар сән көрсетіліміндегі образ.",
+      "duration": "0:22"
+    },
+    {
+      "src": "assets/videos/fashion-kids-collection.mp4",
+      "poster": "assets/videos/fashion-kids-collection.webp",
+      "title": "Балалар киімі көрсетілімі",
+      "category": "fashion",
+      "description": "Подиумдағы түрлі киім образдары.",
+      "duration": "0:48"
+    },
+    {
+      "src": "assets/videos/fashion-kids-stage.mp4",
+      "poster": "assets/videos/fashion-kids-stage.webp",
+      "title": "Сән сахнасында",
+      "category": "fashion",
+      "description": "Балалар сән көрсетіліміндегі сәттер.",
+      "duration": "0:50"
+    },
+    {
+      "src": "assets/videos/fashion-stage-looks.mp4",
+      "poster": "assets/videos/fashion-stage-looks.webp",
+      "title": "Сән сахнасындағы образдар",
+      "category": "fashion",
+      "description": "Сахнадағы киім үлгілері.",
+      "duration": "0:35"
+    },
+    {
+      "src": "assets/videos/advertising-outerwear.mp4",
+      "poster": "assets/videos/advertising-outerwear.webp",
+      "title": "Камера алдында",
+      "category": "advertising",
+      "description": "Сырт киім топтамасының бейнетүсірілімі.",
+      "duration": "0:54"
+    },
+    {
+      "src": "assets/videos/advertising-short-jacket.mp4",
+      "poster": "assets/videos/advertising-short-jacket.webp",
+      "title": "Қысқы қысқа күрте",
+      "category": "advertising",
+      "description": "Сырт киім образын таныстыру.",
+      "duration": "0:46"
+    },
+    {
+      "src": "assets/videos/advertising-detail.mp4",
+      "poster": "assets/videos/advertising-detail.webp",
+      "title": "Образ және деталь",
+      "category": "advertising",
+      "description": "Киім топтамасының жарнамалық бейнесі.",
+      "duration": "0:31"
+    },
+    {
+      "src": "assets/videos/advertising-autumn-outdoor.mp4",
+      "poster": "assets/videos/advertising-autumn-outdoor.webp",
+      "title": "Күзгі көшедегі түсірілім",
+      "category": "advertising",
+      "description": "Сырт киім топтамасының табиғаттағы бейнесі.",
+      "duration": "0:40"
+    },
+    {
+      "src": "assets/videos/advertising-black-coat.mp4",
+      "poster": "assets/videos/advertising-black-coat.webp",
+      "title": "Қара түсті сырт киім",
+      "category": "advertising",
+      "description": "Сырт киімнің қимылдағы көрінісі.",
+      "duration": "0:40"
+    },
+    {
+      "src": "assets/videos/advertising-brown-jacket.mp4",
+      "poster": "assets/videos/advertising-brown-jacket.webp",
+      "title": "Қоңыр күрте",
+      "category": "advertising",
+      "description": "Киім топтамасының студиялық бейнесі.",
+      "duration": "0:35"
+    },
+    {
+      "src": "assets/videos/advertising-casual-look.mp4",
+      "poster": "assets/videos/advertising-casual-look.webp",
+      "title": "Күнделікті образ",
+      "category": "advertising",
+      "description": "Күнделікті киім топтамасының бейнетүсірілімі.",
+      "duration": "0:34"
+    },
+    {
+      "src": "assets/videos/advertising-look-changes.mp4",
+      "poster": "assets/videos/advertising-look-changes.webp",
+      "title": "Образдардың ауысуы",
+      "category": "advertising",
+      "description": "Түсірілімдегі киім образдары.",
+      "duration": "0:11"
+    },
+    {
+      "src": "assets/videos/advertising-autumn-short.mp4",
+      "poster": "assets/videos/advertising-autumn-short.webp",
+      "title": "Күзгі бейнетүсірілім",
+      "category": "advertising",
+      "description": "Күзгі сырт киімнің толық қысқа бейнесі.",
+      "duration": "0:13"
+    },
+    {
+      "src": "assets/videos/fashion-showcase.mp4",
+      "poster": "assets/videos/fashion-showcase.webp",
+      "title": "Подиум мен түсірілім",
+      "category": "fashion",
+      "description": "Сән көрсетілімдері мен жарнамалық түсірілімдердің толық жинағы.",
+      "duration": "1:09"
+    },
+    {
+      "src": "assets/videos/vocal-center-trophies.mp4",
+      "poster": "assets/videos/vocal-center-trophies.webp",
+      "title": "Өнер орталығындағы кубоктар",
+      "category": "vocal",
+      "description": "Айсана вокалға қатысатын орталықтан түсірілген бейне.",
+      "duration": "0:06"
+    }
+  ],
+  "diplomas": [
+    {
+      "file": "assets/documents/diplomas-2020.pdf",
+      "cover": "assets/documents/diplomas-2020.webp",
+      "title": "Алғашқы марапаттар",
+      "year": 2020,
+      "pages": 2
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf",
+      "cover": "assets/documents/diplomas-2022.webp",
+      "title": "Вокал, би және оқу",
+      "year": 2022,
+      "pages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2023.pdf",
+      "cover": "assets/documents/diplomas-2023.webp",
+      "title": "Вокал байқаулары",
+      "year": 2023,
+      "pages": 3
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf",
+      "cover": "assets/documents/diplomas-2024.webp",
+      "title": "Шығармашылық және білім",
+      "year": 2024,
+      "pages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf",
+      "cover": "assets/documents/diplomas-2025.webp",
+      "title": "Өнер және шахмат",
+      "year": 2025,
+      "pages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf",
+      "cover": "assets/documents/diplomas-2026.webp",
+      "title": "Сән көрсетілімдері",
+      "year": 2026,
+      "pages": 6
+    }
+  ],
+  "journal": {
+    "file": "assets/documents/daryna-journal.pdf",
+    "cover": "assets/documents/daryna-journal.webp",
+    "title": "«Ұлт болашағы» журналындағы Айсана"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/aisana_kairzhan/",
+    "handle": "@aisana_kairzhan",
+    "posts": [
+      {
+        "url": "https://www.instagram.com/reel/DPeegGICgiC/",
+        "title": "«Балапан» эфиріндегі сұхбат",
+        "description": "Армандары, әншілік пен актерлік өнер туралы."
+      },
+      {
+        "url": "https://www.instagram.com/p/CPYgXcxBk34/",
+        "title": "Вокалдағы алғашқы жеңістер",
+        "description": "Республикалық байқаудағы бірінші орын туралы жарияланым."
+      }
+    ]
+  }
+};
