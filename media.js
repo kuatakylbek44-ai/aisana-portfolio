@@ -626,7 +626,7 @@ window.PORTFOLIO_MEDIA = {
     "handle": "@aisana_kairzhan",
     "posts": [
       {
-        "url": "https://www.instagram.com/reel/DPeegGICgiC/",
+        "url": "https://www.instagram.com/reel/DPqArHuCh00/?gwpx=M243ZXhtOW92eHJw",
         "title": "«Балапан» эфиріндегі сұхбат",
         "description": "Армандары, әншілік пен актерлік өнер туралы."
       },
