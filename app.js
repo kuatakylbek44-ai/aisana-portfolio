@@ -245,7 +245,7 @@
       const details = el('div', 'diploma-details');
       const meta = el('div', 'diploma-meta');
       if (item.year) meta.append(el('span', '', `${item.year} жыл`));
-      meta.append(el('span', '', item.pages ? `PDF · ${item.pages} бет` : 'PDF құжат'));
+      meta.append(el('span', '', item.page ? `Жинақтағы ${item.page}-бет` : (item.pages ? `PDF · ${item.pages} бет` : 'PDF құжат')));
       details.append(meta, el('h3', '', item.title || 'Шығармашылық жетістік'));
       button.append(frame);
       button.addEventListener('click', () => openDocument(item));
@@ -330,9 +330,19 @@
   }
   function openDocument(item) {
     if (!item.cover) { window.open(item.file, '_blank', 'noopener'); return; }
-    prepareViewer(item.title || 'Жетістік құжаты', item.year ? `${item.year} жыл` : 'Жетістіктер', item.pages ? `Толық құжат: ${item.pages} бет. PDF нұсқасын ашып, барлық бетін қарай аласыз.` : 'Толық нұсқасын PDF форматында қарай аласыз.');
+    prepareViewer(item.title || 'Жетістік құжаты', item.year ? `${item.year} жыл` : 'Жетістіктер', item.page ? `${item.year} жылғы жинақтың ${item.page}-беті. Дипломды үлкейтіп немесе PDF түрінде қарай аласыз.` : (item.pages ? `Толық құжат: ${item.pages} бет. PDF нұсқасын ашып, барлық бетін қарай аласыз.` : 'Толық нұсқасын PDF форматында қарай аласыз.'));
     viewer.append(image(item.cover, item.title || 'Жетістік құжаты'));
-    actions.append(pdfLink(item, 'Толық PDF ашу'));
+    actions.append(pdfLink(item, item.page ? 'PDF бетін ашу' : 'Толық PDF ашу'));
+    if (item.page) {
+      const index = diplomas.indexOf(item);
+      actions.append(el('span', 'viewer-count', `${index + 1} / ${diplomas.length}`));
+      for (const [step, title] of [[-1, 'Алдыңғы'], [1, 'Келесі']]) {
+        const button = el('button', '', title);
+        button.type = 'button';
+        button.addEventListener('click', () => openDocument(diplomas[(index + step + diplomas.length) % diplomas.length]));
+        actions.append(button);
+      }
+    }
     showViewer();
   }
   $('.viewer-close').addEventListener('click', () => dialog.close());

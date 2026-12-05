@@ -352,6 +352,293 @@ window.PORTFOLIO_MEDIA = {
   ],
   "diplomas": [
     {
+      "file": "assets/documents/diplomas-2020.pdf#page=1",
+      "cover": "assets/documents/diplomas-2020-1.webp",
+      "title": "«Ең сұлу» — Laura Abat",
+      "year": 2020,
+      "page": 1,
+      "collectionPages": 2
+    },
+    {
+      "file": "assets/documents/diplomas-2020.pdf#page=2",
+      "cover": "assets/documents/diplomas-2020-2.webp",
+      "title": "«B-Bookman» — III орын",
+      "year": 2020,
+      "page": 2,
+      "collectionPages": 2
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=1",
+      "cover": "assets/documents/diplomas-2022-1.webp",
+      "title": "«Өнер толқыны» — вокал дипломы",
+      "year": 2022,
+      "page": 1,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=2",
+      "cover": "assets/documents/diplomas-2022-2.webp",
+      "title": "«B-Bookman» — қатысу дипломы",
+      "year": 2022,
+      "page": 2,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=3",
+      "cover": "assets/documents/diplomas-2022-3.webp",
+      "title": "Artsport.KZ — II орын",
+      "year": 2022,
+      "page": 3,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=4",
+      "cover": "assets/documents/diplomas-2022-4.webp",
+      "title": "«Қазақстан — менің Отаным» — алғыс хат",
+      "year": 2022,
+      "page": 4,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=5",
+      "cover": "assets/documents/diplomas-2022-5.webp",
+      "title": "Халықаралық өнер фестивалі — II дәреже",
+      "year": 2022,
+      "page": 5,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=6",
+      "cover": "assets/documents/diplomas-2022-6.webp",
+      "title": "«ПОНИ» — халықаралық байқау сертификаты",
+      "year": 2022,
+      "page": 6,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=7",
+      "cover": "assets/documents/diplomas-2022-7.webp",
+      "title": "«Күз кереметтері» — III орын",
+      "year": 2022,
+      "page": 7,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2022.pdf#page=8",
+      "cover": "assets/documents/diplomas-2022-8.webp",
+      "title": "Stage Star — I орын",
+      "year": 2022,
+      "page": 8,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2023.pdf#page=1",
+      "cover": "assets/documents/diplomas-2023-1.webp",
+      "title": "Asia Voice — II орын",
+      "year": 2023,
+      "page": 1,
+      "collectionPages": 3
+    },
+    {
+      "file": "assets/documents/diplomas-2023.pdf#page=2",
+      "cover": "assets/documents/diplomas-2023-2.webp",
+      "title": "«Бала Абай» — сертификат",
+      "year": 2023,
+      "page": 2,
+      "collectionPages": 3
+    },
+    {
+      "file": "assets/documents/diplomas-2023.pdf#page=3",
+      "cover": "assets/documents/diplomas-2023-3.webp",
+      "title": "«Bi Dauysy» — I орын",
+      "year": 2023,
+      "page": 3,
+      "collectionPages": 3
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=1",
+      "cover": "assets/documents/diplomas-2024-1.webp",
+      "title": "«Болашақ миллионерлер» — шахмат сертификаты",
+      "year": 2024,
+      "page": 1,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=2",
+      "cover": "assets/documents/diplomas-2024-2.webp",
+      "title": "Шахмат турнирі — сертификат",
+      "year": 2024,
+      "page": 2,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=3",
+      "cover": "assets/documents/diplomas-2024-3.webp",
+      "title": "«Ұлт болашағы» — сертификат",
+      "year": 2024,
+      "page": 3,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=4",
+      "cover": "assets/documents/diplomas-2024-4.webp",
+      "title": "«Тәтті торт» — «Ойы озық» мадақтамасы",
+      "year": 2024,
+      "page": 4,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=5",
+      "cover": "assets/documents/diplomas-2024-5.webp",
+      "title": "«Тәуелсіз елдің ұрпағымын!» — алғыс хат",
+      "year": 2024,
+      "page": 5,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=6",
+      "cover": "assets/documents/diplomas-2024-6.webp",
+      "title": "«Ұшқыр ой алаңы» — III дәрежелі диплом",
+      "year": 2024,
+      "page": 6,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=7",
+      "cover": "assets/documents/diplomas-2024-7.webp",
+      "title": "«Бақытты балалық шақ» — алғыс хат",
+      "year": 2024,
+      "page": 7,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2024.pdf#page=8",
+      "cover": "assets/documents/diplomas-2024-8.webp",
+      "title": "«Жансая» орталығы — алғыс хат",
+      "year": 2024,
+      "page": 8,
+      "collectionPages": 8
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=1",
+      "cover": "assets/documents/diplomas-2025-1.webp",
+      "title": "«Яркие звезды» — I дәреже",
+      "year": 2025,
+      "page": 1,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=2",
+      "cover": "assets/documents/diplomas-2025-2.webp",
+      "title": "«Жансая» — концертке қатысқаны үшін алғыс хат",
+      "year": 2025,
+      "page": 2,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=3",
+      "cover": "assets/documents/diplomas-2025-3.webp",
+      "title": "Laura Abat — шығармашылық еңбегі үшін алғыс хат",
+      "year": 2025,
+      "page": 3,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=4",
+      "cover": "assets/documents/diplomas-2025-4.webp",
+      "title": "Шахмат — V разряд сертификаты",
+      "year": 2025,
+      "page": 4,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=5",
+      "cover": "assets/documents/diplomas-2025-5.webp",
+      "title": "«Бала шабыты» — II дәрежелі лауреат",
+      "year": 2025,
+      "page": 5,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2025.pdf#page=6",
+      "cover": "assets/documents/diplomas-2025-6.webp",
+      "title": "«Жансая» — өнер көрсеткені үшін алғыс хат",
+      "year": 2025,
+      "page": 6,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=1",
+      "cover": "assets/documents/diplomas-2026-1.webp",
+      "title": "Summer Fashion Show — сертификат",
+      "year": 2026,
+      "page": 1,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=2",
+      "cover": "assets/documents/diplomas-2026-2.webp",
+      "title": "Наурыз сән көрсетілімі — алғыс хат",
+      "year": 2026,
+      "page": 2,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=3",
+      "cover": "assets/documents/diplomas-2026-3.webp",
+      "title": "Winter Collection Fashion Show — диплом",
+      "year": 2026,
+      "page": 3,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=4",
+      "cover": "assets/documents/diplomas-2026-4.webp",
+      "title": "Global City — сән көрсетілімі дипломы",
+      "year": 2026,
+      "page": 4,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=5",
+      "cover": "assets/documents/diplomas-2026-5.webp",
+      "title": "Kids Fashion Show — диплом",
+      "year": 2026,
+      "page": 5,
+      "collectionPages": 6
+    },
+    {
+      "file": "assets/documents/diplomas-2026.pdf#page=6",
+      "cover": "assets/documents/diplomas-2026-6.webp",
+      "title": "«Болашақ балалары — Fashion × Art» — диплом",
+      "year": 2026,
+      "page": 6,
+      "collectionPages": 6
+    }
+  ],
+  "journal": {
+    "file": "assets/documents/daryna-journal.pdf",
+    "cover": "assets/documents/daryna-journal.webp",
+    "title": "«Ұлт болашағы» журналындағы Айсана"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/aisana_kairzhan/",
+    "handle": "@aisana_kairzhan",
+    "posts": [
+      {
+        "url": "https://www.instagram.com/reel/DPeegGICgiC/",
+        "title": "«Балапан» эфиріндегі сұхбат",
+        "description": "Армандары, әншілік пен актерлік өнер туралы."
+      },
+      {
+        "url": "https://www.instagram.com/p/CPYgXcxBk34/",
+        "title": "Вокалдағы алғашқы жеңістер",
+        "description": "Республикалық байқаудағы бірінші орын туралы жарияланым."
+      }
+    ]
+  },
+  "diplomaCollections": [
+    {
       "file": "assets/documents/diplomas-2020.pdf",
       "cover": "assets/documents/diplomas-2020.webp",
       "title": "Алғашқы марапаттар",
@@ -393,26 +680,5 @@ window.PORTFOLIO_MEDIA = {
       "year": 2026,
       "pages": 6
     }
-  ],
-  "journal": {
-    "file": "assets/documents/daryna-journal.pdf",
-    "cover": "assets/documents/daryna-journal.webp",
-    "title": "«Ұлт болашағы» журналындағы Айсана"
-  },
-  "instagram": {
-    "url": "https://www.instagram.com/aisana_kairzhan/",
-    "handle": "@aisana_kairzhan",
-    "posts": [
-      {
-        "url": "https://www.instagram.com/reel/DPeegGICgiC/",
-        "title": "«Балапан» эфиріндегі сұхбат",
-        "description": "Армандары, әншілік пен актерлік өнер туралы."
-      },
-      {
-        "url": "https://www.instagram.com/p/CPYgXcxBk34/",
-        "title": "Вокалдағы алғашқы жеңістер",
-        "description": "Республикалық байқаудағы бірінші орын туралы жарияланым."
-      }
-    ]
-  }
+  ]
 };
