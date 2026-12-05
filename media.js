@@ -1,10 +1,30 @@
 window.PORTFOLIO_MEDIA = {
   "hero": {
-    "src": "assets/photos/hero.webp",
-    "alt": "Айсана — ұлттық әшекеймен түскен портрет",
-    "position": "50% 34%"
+    "src": "assets/photos/studio-portrait.jpeg",
+    "alt": "Ақ фонда түсірілген студиялық портрет",
+    "position": "50% 35%"
   },
   "photos": [
+    {
+      "src": "assets/photos/studio-portrait.jpeg",
+      "alt": "Ақ фонда түсірілген студиялық портрет",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/studio-full-length.jpeg",
+      "alt": "Ақ фонда түсірілген толық бойлы сән фотосы",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/christmas-candy.jpeg",
+      "alt": "Жаңа жылдық фотосессия — мерекелік образ",
+      "category": "fashion"
+    },
+    {
+      "src": "assets/photos/christmas-gift.jpeg",
+      "alt": "Жаңа жылдық фотосессия — сыйлық қорабындағы портрет",
+      "category": "fashion"
+    },
     {
       "src": "assets/photos/summer-portrait.webp",
       "alt": "Жазғы фотосессия — қалпақпен түскен портрет",
